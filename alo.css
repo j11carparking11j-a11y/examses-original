@@ -88,4 +88,12 @@ img { display: block; max-width: 100%; }
 .panama .china { margin: 20px 0 30px; }
 .jamaica { color: #b9c7e4; }
 .honduras { width: 600px; max-width: 100%; }
+.iceland { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 60px; }
+.cyprus { width: 570px; max-width: 100%; display: flex; flex-wrap: wrap; gap: 30px; }
+.malta { width: 270px; padding: 30px; background: #f4f9fe; font: 24px 'Cardo', serif; }
+.estonia { width: 50px; height: 50px; margin-bottom: 30px; border-radius: 50%; background: #ffc943; text-align: center; line-height: 50px; }
+.latvia { position: relative; width: 500px; max-width: calc(100% - 30px); margin: 0 30px 30px 0; }
+.latvia::before { content: ''; position: absolute; inset: 30px -40px -40px 30px; border: 10px solid #ffc943; }
+.latvia img { position: relative; width: 100%; }
+@media (max-width: 600px) { .malta { width: 100%; } }
 
