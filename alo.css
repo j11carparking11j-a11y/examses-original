@@ -125,4 +125,11 @@ img { display: block; max-width: 100%; }
 .cameroon { font: 24px 'Cardo', serif; }
 .ethiopia { display: flex; justify-content: space-between; align-items: center; font-size: 16px; }
 .ethiopia a { font: 20px 'Cardo', serif; border-bottom: 2px solid #1c3764; }
+.tanzania { padding: 80px 20px; background: #ffc943; text-align: center; box-shadow: 0 0 20px rgba(0,0,0,0.12); }
+.tanzania .china { background: #1c3764; }
+.zambia { max-width: 600px; margin: -20px auto 40px; }
+.zimbabwe { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+.namibia, .botswana { height: 80px; border: none; font: inherit; }
+.namibia { width: 700px; max-width: 100%; padding: 0 30px; }
+.botswana { width: 300px; max-width: 100%; background: #1c3764; color: white; cursor: pointer; }
 
