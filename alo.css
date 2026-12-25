@@ -106,4 +106,16 @@ img { display: block; max-width: 100%; }
 .armenia::before { content: ''; width: 16px; height: 16px; border-radius: 50%; background: #ffc943; }
 .georgia { width: 460px; max-width: 100%; margin: 60px 0 20px; }
 .uzbekistan { color: #1c3764; }
+.oman { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 60px; }
+.yemen { width: 450px; max-width: 100%; }
+.yemen .china { margin: 20px 0 30px; }
+.lebanon { font-size: 32px; color: #ffc943; margin-top: 30px; }
+.lebanon span { font: 24px 'Cardo', serif; color: #1c3764; }
+.israel { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 30px; }
+.angola { display: flex; flex-direction: column; gap: 30px; }
+.mongolia { width: 310px; padding: 30px; background: #1c3764; color: #b9c7e4; }
+.pakistan { display: flex; align-items: center; gap: 20px; color: white; }
+.pakistan img { width: 80px; height: 80px; border-radius: 50%; }
+.bahrain { color: #ffc943; }
+.kuwait { font: 24px 'Cardo', serif; color: white; margin: 20px 0 10px; }
 
