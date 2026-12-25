@@ -52,3 +52,13 @@ img { display: block; max-width: 100%; }
 .chile { color: #b9c7e4; margin-left: 26px; }
 .iran { flex: 0 1 500px; min-width: 280px; width: 500px; height: auto; }
 @media (max-width: 500px) { .norway { font-size: 40px; } }
+.nepal { display: flex; flex-wrap: wrap; justify-content: center; gap: 60px; }
+.poland { width: 570px; max-width: 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 30px; }
+.poland img { width: 240px; }
+.ukraine { width: 290px; }
+.austria { font: 32px 'Cardo', serif; }
+.belgium { font-size: 24px; color: #ffc943; }
+.denmark { color: #999da6; margin: 10px 0; }
+.finland { display: flex; align-items: center; gap: 10px; font: 24px 'Cardo', serif; }
+.finland::before { content: ''; width: 16px; height: 16px; border-radius: 50%; background: #ffc943; }
+
