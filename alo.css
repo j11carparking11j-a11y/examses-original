@@ -82,4 +82,10 @@ img { display: block; max-width: 100%; }
 .ecuador img { max-width: 220px; }
 .bolivia { font: 24px 'Cardo', serif; margin: 20px 0 10px; }
 .paraguay { color: #999da6; }
+.uruguay { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 30px; background: #1c3764; color: white; }
+.uruguay .india { color: white; }
+.panama { width: 560px; max-width: 100%; }
+.panama .china { margin: 20px 0 30px; }
+.jamaica { color: #b9c7e4; }
+.honduras { width: 600px; max-width: 100%; }
 
