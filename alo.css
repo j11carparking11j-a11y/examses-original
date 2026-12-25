@@ -76,4 +76,10 @@ img { display: block; max-width: 100%; }
 .malaysia img { width: 130px; }
 .singapore { font: 24px 'Cardo', serif; color: #ffc943; }
 @media (max-width: 600px) { .vietnam { gap: 20px; } .vietnam > div:first-child { border-left: 1px solid #ffc943; } }
+.argentina { display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; text-align: center; }
+.colombia { width: 270px; }
+.ecuador { height: 120px; display: flex; justify-content: center; align-items: center; }
+.ecuador img { max-width: 220px; }
+.bolivia { font: 24px 'Cardo', serif; margin: 20px 0 10px; }
+.paraguay { color: #999da6; }
 
