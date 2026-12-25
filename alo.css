@@ -96,4 +96,14 @@ img { display: block; max-width: 100%; }
 .latvia::before { content: ''; position: absolute; inset: 30px -40px -40px 30px; border: 10px solid #ffc943; }
 .latvia img { position: relative; width: 100%; }
 @media (max-width: 600px) { .malta { width: 100%; } }
+.lithuania { background: #f4f9fe; text-align: center; }
+.slovakia { display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; text-align: left; }
+.slovenia { width: 585px; max-width: 100%; padding: 30px; background: white; }
+.croatia { font: 24px 'Cardo', serif; }
+.serbia { color: #999da6; margin: 10px 0; }
+.albania { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; color: #999da6; font-size: 16px; }
+.armenia { display: flex; align-items: center; gap: 10px; font: 24px 'Cardo', serif; color: #1c3764; }
+.armenia::before { content: ''; width: 16px; height: 16px; border-radius: 50%; background: #ffc943; }
+.georgia { width: 460px; max-width: 100%; margin: 60px 0 20px; }
+.uzbekistan { color: #1c3764; }
 
