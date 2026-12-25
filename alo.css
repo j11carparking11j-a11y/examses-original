@@ -132,4 +132,18 @@ img { display: block; max-width: 100%; }
 .namibia, .botswana { height: 80px; border: none; font: inherit; }
 .namibia { width: 700px; max-width: 100%; padding: 0 30px; }
 .botswana { width: 300px; max-width: 100%; background: #1c3764; color: white; cursor: pointer; }
+.chad { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 30px;
+  padding: 80px max(20px, calc(50% - 600px)) 30px; background: #1c3764; color: #b9c7e4; }
+.chad .italy { color: white; }
+.sudan { display: flex; gap: 10px; margin-top: 30px; }
+.sudan img { width: 60px; }
+.libya { width: 220px; }
+.tunisia { font: 32px 'Cardo', serif; color: white; margin-bottom: 20px; }
+.mali { display: block; margin-bottom: 10px; }
+.chad .mali { color: #b9c7e4; }
+.mali::before { content: '··· '; color: #ffc943; font-weight: 700; }
+.algeria { width: 390px; max-width: 100%; }
+.rwanda { display: flex; gap: 20px; margin-bottom: 20px; }
+.rwanda b { width: 90px; flex-shrink: 0; font: 20px 'Cardo', serif; color: white; }
+.uganda { width: 100%; text-align: center; margin-top: 50px; }
 
