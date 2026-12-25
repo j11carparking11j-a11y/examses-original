@@ -1,0 +1,54 @@
+
+@font-face { font-family: 'Cardo'; src: url('../fonts/cardo-latin-400-normal.woff2'); }
+@font-face { font-family: 'Inter'; src: url('../fonts/inter-latin-400-normal.woff2'); }
+@font-face { font-family: 'Inter'; src: url('../fonts/inter-latin-700-normal.woff2'); font-weight: 700; }
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font: 18px/1.7 'Inter', sans-serif; color: #1c3764; }
+a { color: #1c3764; text-decoration: none; }
+img { display: block; max-width: 100%; }
+
+.canada { padding: 80px max(20px, calc(50% - 600px)); }                 
+.india  { font: 40px/1.3 'Cardo', serif; color: #1c3764; }              
+.canada > .india { text-align: center; }
+.china  { width: 54px; height: 3px; margin: 20px auto 60px; background: #ffc943; }  
+.mexico { display: inline-block; width: 240px; padding: 20px; text-align: center;  
+  font: 20px 'Cardo', serif; color: #1c3764; background: #ffc943; }
+.ireland { display: inline-block; width: 220px; margin-top: 30px; padding: 20px; text-align: center;
+  border: 2px solid #ffc943; font: 20px 'Cardo', serif; }                               
+.uruguay .ireland { color: white; }
+
+
+@media (min-width: 1280px) {
+  .canada, .tajikistan, .chad { min-height: 1000px; align-content: center; }
+  .tajikistan { align-content: flex-start; }
+  .germany { min-height: 740px; align-content: center; }
+}
+
+.tajikistan { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 30px;
+
+  padding: 30px max(20px, calc(50% - 600px)) 80px; background: #1c3764; color: white; }
+.tajikistan a { color: white; }
+.japan { display: flex; flex-wrap: wrap; align-items: center; gap: 30px; }
+.italy { display: flex; align-items: center; gap: 10px; font-size: 24px; font-weight: 700; }
+.italy img { width: 30px; }
+.france { display: flex; gap: 10px; }
+.france img { width: 40px; }
+.spain { display: flex; flex-wrap: wrap; align-items: center; gap: 30px; }
+.spain img { width: 24px; }
+.spain .brazil { color: #ffc943; }
+.tajikistan .mexico { color: #1c3764; }
+.germany { width: 100%; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 30px; margin-top: 50px; }
+.russia { flex: 1 1 500px; max-width: 600px; }
+.turkey { display: flex; align-items: center; gap: 10px; font: 24px 'Cardo', serif; }
+.egypt { width: 40px; height: 3px; background: #ffc943; }
+.norway { font: 64px/1.3 'Cardo', serif; margin: 20px 0; }
+.sweden { color: #b9c7e4; }
+.greece { display: flex; flex-wrap: wrap; align-items: center; gap: 30px; margin: 30px 0; }
+.kenya { font: 24px 'Cardo', serif; border-bottom: 2px solid white; }
+.cuba { display: flex; flex-wrap: wrap; gap: 30px; }
+.peru { display: flex; align-items: center; gap: 10px; font: 24px 'Cardo', serif; }
+.peru::before { content: ''; width: 16px; height: 16px; border-radius: 50%; background: #ffc943; }
+.chile { color: #b9c7e4; margin-left: 26px; }
+.iran { flex: 0 1 500px; min-width: 280px; width: 500px; height: auto; }
+@media (max-width: 500px) { .norway { font-size: 40px; } }
