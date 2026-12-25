@@ -118,4 +118,11 @@ img { display: block; max-width: 100%; }
 .pakistan img { width: 80px; height: 80px; border-radius: 50%; }
 .bahrain { color: #ffc943; }
 .kuwait { font: 24px 'Cardo', serif; color: white; margin: 20px 0 10px; }
+.nigeria { display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; text-align: left; }
+.ghana { width: 380px; max-width: 100%; display: flex; flex-direction: column; background: white; }
+.ghana img { width: 100%; height: 320px; object-fit: cover; }
+.senegal { flex: 1; display: flex; flex-direction: column; justify-content: space-between; padding: 30px; }
+.cameroon { font: 24px 'Cardo', serif; }
+.ethiopia { display: flex; justify-content: space-between; align-items: center; font-size: 16px; }
+.ethiopia a { font: 20px 'Cardo', serif; border-bottom: 2px solid #1c3764; }
 
